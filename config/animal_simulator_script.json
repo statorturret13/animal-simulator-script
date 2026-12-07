@@ -1,0 +1,7 @@
+{
+  "package": "animal-simulator-script",
+  "target": "Animal Simulator",
+  "version": "v3.9.1",
+  "arch": "x86_64",
+  "salt": "85ad1c"
+}
